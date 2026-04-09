@@ -1,0 +1,30 @@
+body{
+    background-color: aqua;
+}
+.container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+}
+label{
+    font-size: 14px;
+    color: grey;
+
+}
+input,
+select{
+    padding: 10px;
+    border: 1px solid grey;
+    border-radius: 8px;
+}
